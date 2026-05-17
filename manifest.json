@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Bulk Link Opener Pro",
+  "version": "2.0",
+  "description": "Open list of tabs and save link collections.",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "128": "icon.svg"
+  }
+}

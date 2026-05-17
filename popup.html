@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 340px; padding: 15px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; margin: 0; color: #333; }
+    h3 { margin-top: 0; color: #dd2476; display: flex; align-items: center; gap: 8px; }
+    textarea { width: 100%; height: 120px; box-sizing: border-box; border: 2px solid #ddd; border-radius: 6px; padding: 8px; resize: none; font-family: monospace; }
+    textarea:focus { border-color: #ff512f; outline: none; }
+    
+    .btn-group { display: flex; gap: 8px; margin-top: 8px; margin-bottom: 15px; }
+    button { flex: 1; padding: 10px; cursor: pointer; border: none; border-radius: 6px; font-weight: bold; transition: transform 0.1s, opacity 0.2s; }
+    button:active { transform: scale(0.98); }
+    
+    #openBtn { background: linear-gradient(45deg, #ff512f, #dd2476); color: white; }
+    #saveBtn { background: #e0e0e0; color: #333; }
+    #saveBtn:hover { background: #d4d4d4; }
+
+    .section-title { font-size: 0.9rem; font-weight: bold; color: #666; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+    #collectionList { max-height: 150px; overflow-y: auto; background: white; border: 1px solid #eee; border-radius: 6px; padding: 5px; }
+    
+    .collection-item { display: flex; justify-content: space-between; align-items: center; padding: 8px; border-bottom: 1px solid #f1f1f1; }
+    .collection-item:last-child { border-bottom: none; }
+    .collection-name { cursor: pointer; font-weight: 500; color: #222; flex-grow: 1; }
+    .collection-name:hover { color: #ff512f; }
+    .delete-btn { background: none; border: none; color: #ff4d4d; cursor: pointer; font-size: 14px; padding: 0 5px; font-weight: bold;}
+    .delete-btn:hover { color: #cc0000; }
+  </style>
+</head>
+<body>
+
+  <h3>🚀 Bulk Link Opener Pro</h3>
+  
+  <textarea id="urlList" placeholder="Paste links here (one per line)...&#10;example.com&#10;github.com"></textarea>
+  
+  <div class="btn-group">
+    <button id="openBtn">Launch Tabs</button>
+    <button id="saveBtn">Save List</button>
+  </div>
+
+  <div class="section-title">Saved Collections</div>
+  <div id="collectionList">
+    <!-- Collections will be dynamically injected here -->
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

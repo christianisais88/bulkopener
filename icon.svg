@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Vibrant, eye-catching gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF512F" />
+      <stop offset="100%" stop-color="#DD2476" />
+    </linearGradient>
+    <linearGradient id="rocketGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0E0E0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle with shadow effect -->
+  <circle cx="64" cy="64" r="60" fill="url(#bgGrad)" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.3))"/>
+
+  <!-- Browser Tab Shapes in Background -->
+  <path d="M30 50 h35 v10 h-35 z" fill="#ffffff" opacity="0.3" rx="3" />
+  <path d="M45 42 h35 v10 h-35 z" fill="#ffffff" opacity="0.5" rx="3" />
+
+  <!-- Main Launching Rocket -->
+  <g transform="translate(34, 30) rotate(45 32 32)">
+    <!-- Rocket Blast/Fire -->
+    <path d="M27 55 L32 75 L37 55 Z" fill="#FFCC00" />
+    <path d="M29 55 L32 68 L35 55 Z" fill="#FF6600" />
+    <!-- Rocket Fins -->
+    <path d="M17 50 L22 35 L27 50 Z" fill="#990033" />
+    <path d="M37 50 L42 35 L47 50 Z" fill="#990033" />
+    <!-- Rocket Body -->
+    <rect x="22" y="15" width="20" height="38" rx="10" fill="url(#rocketGrad)" />
+    <!-- Rocket Tip -->
+    <path d="M22 20 Q32 0 42 20 Z" fill="#990033" />
+    <!-- Rocket Window -->
+    <circle cx="32" cy="28" r="4" fill="#333" />
+  </g>
+</svg>
